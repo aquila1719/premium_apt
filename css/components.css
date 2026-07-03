@@ -273,6 +273,9 @@
   border-color: var(--color-signal);
   transform: translateY(-2px);
 }
+.card:active {
+  transform: scale(0.95);
+}
 .card__tag {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
