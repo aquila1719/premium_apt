@@ -49,3 +49,27 @@ window.INU.bindTheme = function bindTheme() {
     btn.textContent = label();
   });
 };
+
+/** 필터 칩(기본/프리미엄) 클릭 시 data-filter 가 일치하는 카드만 표시 */
+window.INU.bindFilterChips = function bindFilterChips() {
+  const chips = document.querySelectorAll(".chip[data-filter]");
+  const cards = document.querySelectorAll(".card-grid [data-filter]");
+  if (!chips.length || !cards.length) return;
+
+  function applyFilter(filter) {
+    cards.forEach((card) => {
+      card.hidden = card.dataset.filter !== filter;
+    });
+  }
+
+  chips.forEach((chip) => {
+    chip.addEventListener("click", () => {
+      chips.forEach((c) => c.classList.remove("is-active"));
+      chip.classList.add("is-active");
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  const initial = document.querySelector(".chip.is-active[data-filter]") || chips[0];
+  applyFilter(initial.dataset.filter);
+};

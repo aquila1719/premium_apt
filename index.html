@@ -55,12 +55,12 @@
       <!-- 히어로 : 딥스페이스 정적 히어로 (별자리 캔버스 없음) -->
       <section class="hero">
         <div class="hero__inner">
-          <p class="t-eyebrow">INU Lecture Starter Kit</p>
+          <p class="t-eyebrow">Living Information</p>
           <h1 class="t-hero-display">
-            강의 프로젝트를 <span class="hero-accent">여기서</span> 시작하세요
+            아파트 정보를 <span class="hero-accent">여기서</span> 확인해보세요
           </h1>
           <p class="t-lead">
-            순수 HTML · CSS · JS. 빌드 없이 github.io 에 바로 배포됩니다.
+            사이트에 직접 접속할 수 있습니다
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary btn--lg" href="components.html"
@@ -75,56 +75,122 @@
       <section class="container-grid" style="padding-block: var(--space-12)">
         <p class="t-eyebrow" style="margin-bottom: var(--space-3)">Filter</p>
         <div class="chip-row" style="margin-bottom: var(--space-8)">
-          <button class="chip is-active" type="button">전체</button>
-          <button class="chip" type="button">기초</button>
-          <button class="chip" type="button">컴포넌트</button>
-          <button class="chip" type="button">배포</button>
+          <button class="chip is-active" type="button" data-filter="basic">기본</button>
+          <button class="chip" type="button" data-filter="premium">프리미엄</button>
         </div>
 
         <div class="card-grid">
-          <a class="card" href="https://hauterre.co.kr/" target="_blank" rel="noopener noreferrer">
+          <div class="card" data-filter="basic">
+            <p class="card__tag">DL E&C(구 대림건설)</p>
+            <h2 class="card__title">e편한세상</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">대우건설</p>
+            <h2 class="card__title">푸르지오</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">현대건설</p>
+            <h2 class="card__title">힐스테이트</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">롯데건설</p>
+            <h2 class="card__title">롯데캐슬</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">포스코건설</p>
+            <h2 class="card__title">더샵</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">SK에코플랜트</p>
+            <h2 class="card__title">SK뷰</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">두산건설</p>
+            <h2 class="card__title">위브</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">호반건설</p>
+            <h2 class="card__title">베르디움</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">대방건설</p>
+            <h2 class="card__title">대방노블랜드</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">동부건설</p>
+            <h2 class="card__title">센트레빌</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">금호건설</p>
+            <h2 class="card__title">금호어울림</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">삼성물산</p>
+            <h2 class="card__title">래미안</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">GS건설</p>
+            <h2 class="card__title">자이</h2>
+          </div>
+
+          <div class="card" data-filter="basic">
+            <p class="card__tag">HCD현대산업개발</p>
+            <h2 class="card__title">아이파크</h2>
+          </div>
+
+          <a class="card" data-filter="premium" href="https://hauterre.co.kr/" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">포스코건설</p>
             <h2 class="card__title">오티에르(HAUTEREE)</h2>
             <p class="card__desc">https://hauterre.co.kr/</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
 
-          <a class="card" href="https://www.acro.co.kr/" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-filter="premium" href="https://www.acro.co.kr/" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">DL이앤씨(구 대림건설)</p>
             <h2 class="card__title">아크로(ACRO)</h2>
             <p class="card__desc">https://www.acro.co.kr/</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
 
-          <a class="card" href="https://www.the-h.co.kr/" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-filter="premium" href="https://www.the-h.co.kr/" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">현대건설</p>
             <h2 class="card__title">디에이치(THE H)</h2>
             <p class="card__desc">https://www.the-h.co.kr/</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
 
-          <a class="card" href="https://www.lottecon.co.kr/Medias/leel" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-filter="premium" href="https://www.lottecon.co.kr/Medias/leel" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">롯데건설</p>
             <h2 class="card__title">르엘(LE-EL)</h2>
             <p class="card__desc">https://www.lottecon.co.kr/Medias/leel</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
 
-          <a class="card" href="https://www.skdefine.com/" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-filter="premium" href="https://www.skdefine.com/" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">SK에코플랜트</p>
             <h2 class="card__title">드파인(DEFINE)</h2>
             <p class="card__desc">https://www.skdefine.com/</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
 
-          <a class="card" href="https://www.trimage-doosan.com/" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-filter="premium" href="https://www.trimage-doosan.com/" target="_blank" rel="noopener noreferrer">
             <p class="card__tag">두산건설</p>
             <h2 class="card__title">트리마제(Trimage)</h2>
             <p class="card__desc">https://www.trimage-doosan.com/</p>
             <p class="card__foot">↳ 공식 사이트</p>
           </a>
-
-
         </div>
       </section>
     </main>

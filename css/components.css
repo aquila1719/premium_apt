@@ -258,6 +258,9 @@
   grid-template-columns: 1fr;
   gap: var(--space-4);
 }
+.card-grid [hidden] {
+  display: none;
+}
 
 .card {
   display: flex;

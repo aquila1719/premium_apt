@@ -109,6 +109,9 @@ function mountLayout() {
   if (window.INU && typeof window.INU.bindTheme === "function") {
     window.INU.bindTheme();
   }
+  if (window.INU && typeof window.INU.bindFilterChips === "function") {
+    window.INU.bindFilterChips();
+  }
 }
 
 if (document.readyState === "loading") {
